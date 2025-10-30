@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\bin\Debug\net8.0\Assignment16-MediaPlayer.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\bin\Debug\net8.0\Assignment16-MediaPlayer.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\bin\Debug\net8.0\Assignment16-MediaPlayer.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\bin\Debug\net8.0\Assignment16-MediaPlayer.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\bin\Debug\net8.0\Assignment16-MediaPlayer.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\refint\Assignment16-MediaPlayer.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\Assignment16-MediaPlayer.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment16-MediaPlayer\obj\Debug\net8.0\ref\Assignment16-MediaPlayer.dll

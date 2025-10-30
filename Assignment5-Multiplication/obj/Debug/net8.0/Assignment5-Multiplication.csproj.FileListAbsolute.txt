@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\bin\Debug\net8.0\Assignment5-Multiplication.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\bin\Debug\net8.0\Assignment5-Multiplication.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\bin\Debug\net8.0\Assignment5-Multiplication.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\bin\Debug\net8.0\Assignment5-Multiplication.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\bin\Debug\net8.0\Assignment5-Multiplication.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\refint\Assignment5-Multiplication.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\Assignment5-Multiplication.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5-Multiplication\obj\Debug\net8.0\ref\Assignment5-Multiplication.dll

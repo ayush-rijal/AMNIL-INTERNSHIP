@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\bin\Debug\net8.0\StudentGradeManagementSystem.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\bin\Debug\net8.0\StudentGradeManagementSystem.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\bin\Debug\net8.0\StudentGradeManagementSystem.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\bin\Debug\net8.0\StudentGradeManagementSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\bin\Debug\net8.0\StudentGradeManagementSystem.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\refint\StudentGradeManagementSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\StudentGradeManagementSystem.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\StudentGradeManagementSystem\obj\Debug\net8.0\ref\StudentGradeManagementSystem.dll

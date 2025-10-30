@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\bin\Debug\net8.0\Assignment13-EmployeeClass.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\bin\Debug\net8.0\Assignment13-EmployeeClass.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\bin\Debug\net8.0\Assignment13-EmployeeClass.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\bin\Debug\net8.0\Assignment13-EmployeeClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\bin\Debug\net8.0\Assignment13-EmployeeClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\refint\Assignment13-EmployeeClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\Assignment13-EmployeeClass.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment13-EmployeeClass\obj\Debug\net8.0\ref\Assignment13-EmployeeClass.dll

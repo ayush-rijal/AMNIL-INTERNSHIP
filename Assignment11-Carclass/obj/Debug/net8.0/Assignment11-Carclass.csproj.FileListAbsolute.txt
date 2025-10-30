@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\bin\Debug\net8.0\Assignment11-Carclass.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\bin\Debug\net8.0\Assignment11-Carclass.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\bin\Debug\net8.0\Assignment11-Carclass.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\bin\Debug\net8.0\Assignment11-Carclass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\bin\Debug\net8.0\Assignment11-Carclass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\refint\Assignment11-Carclass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\Assignment11-Carclass.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11-Carclass\obj\Debug\net8.0\ref\Assignment11-Carclass.dll

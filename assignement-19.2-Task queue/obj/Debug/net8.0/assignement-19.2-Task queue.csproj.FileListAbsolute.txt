@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\bin\Debug\net8.0\assignement-19.2-Task queue.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\bin\Debug\net8.0\assignement-19.2-Task queue.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\bin\Debug\net8.0\assignement-19.2-Task queue.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\bin\Debug\net8.0\assignement-19.2-Task queue.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\bin\Debug\net8.0\assignement-19.2-Task queue.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\refint\assignement-19.2-Task queue.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\assignement-19.2-Task queue.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\assignement-19.2-Task queue\obj\Debug\net8.0\ref\assignement-19.2-Task queue.dll

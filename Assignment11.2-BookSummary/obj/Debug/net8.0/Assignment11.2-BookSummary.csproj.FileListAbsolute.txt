@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\bin\Debug\net8.0\Assignment11.2-BookSummary.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\bin\Debug\net8.0\Assignment11.2-BookSummary.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\bin\Debug\net8.0\Assignment11.2-BookSummary.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\bin\Debug\net8.0\Assignment11.2-BookSummary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\bin\Debug\net8.0\Assignment11.2-BookSummary.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\refint\Assignment11.2-BookSummary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\Assignment11.2-BookSummary.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment11.2-BookSummary\obj\Debug\net8.0\ref\Assignment11.2-BookSummary.dll

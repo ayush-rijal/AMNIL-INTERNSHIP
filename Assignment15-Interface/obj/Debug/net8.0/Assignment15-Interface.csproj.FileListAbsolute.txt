@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\bin\Debug\net8.0\Assignment15-Interface.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\bin\Debug\net8.0\Assignment15-Interface.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\bin\Debug\net8.0\Assignment15-Interface.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\bin\Debug\net8.0\Assignment15-Interface.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\bin\Debug\net8.0\Assignment15-Interface.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\refint\Assignment15-Interface.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\Assignment15-Interface.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment15-Interface\obj\Debug\net8.0\ref\Assignment15-Interface.dll

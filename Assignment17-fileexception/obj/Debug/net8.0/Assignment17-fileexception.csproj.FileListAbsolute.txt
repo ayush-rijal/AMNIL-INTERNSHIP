@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\bin\Debug\net8.0\Assignment17-fileexception.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\bin\Debug\net8.0\Assignment17-fileexception.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\bin\Debug\net8.0\Assignment17-fileexception.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\bin\Debug\net8.0\Assignment17-fileexception.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\bin\Debug\net8.0\Assignment17-fileexception.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\refint\Assignment17-fileexception.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\Assignment17-fileexception.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment17-fileexception\obj\Debug\net8.0\ref\Assignment17-fileexception.dll

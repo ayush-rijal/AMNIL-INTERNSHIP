@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\bin\Debug\net8.0\Assignment6.2-SumEvenNumber.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\bin\Debug\net8.0\Assignment6.2-SumEvenNumber.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\bin\Debug\net8.0\Assignment6.2-SumEvenNumber.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\bin\Debug\net8.0\Assignment6.2-SumEvenNumber.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\bin\Debug\net8.0\Assignment6.2-SumEvenNumber.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\refint\Assignment6.2-SumEvenNumber.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\Assignment6.2-SumEvenNumber.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.2-SumEvenNumber\obj\Debug\net8.0\ref\Assignment6.2-SumEvenNumber.dll

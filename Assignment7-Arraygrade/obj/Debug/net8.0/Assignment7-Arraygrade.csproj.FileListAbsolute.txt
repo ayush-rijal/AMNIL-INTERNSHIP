@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\bin\Debug\net8.0\Assignment7-Arraygrade.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\bin\Debug\net8.0\Assignment7-Arraygrade.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\bin\Debug\net8.0\Assignment7-Arraygrade.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\bin\Debug\net8.0\Assignment7-Arraygrade.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\bin\Debug\net8.0\Assignment7-Arraygrade.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\refint\Assignment7-Arraygrade.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\Assignment7-Arraygrade.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment7-Arraygrade\obj\Debug\net8.0\ref\Assignment7-Arraygrade.dll

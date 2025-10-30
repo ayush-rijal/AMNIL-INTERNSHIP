@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Assignment15-Interface/1.0.0": {
+        "runtime": {
+          "Assignment15-Interface.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Assignment15-Interface/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

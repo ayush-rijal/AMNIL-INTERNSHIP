@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\bin\Debug\net8.0\PersonalInformationSumary.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\bin\Debug\net8.0\PersonalInformationSumary.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\bin\Debug\net8.0\PersonalInformationSumary.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\bin\Debug\net8.0\PersonalInformationSumary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\bin\Debug\net8.0\PersonalInformationSumary.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\refint\PersonalInformationSumary.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\PersonalInformationSumary.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Task3\obj\Debug\net8.0\ref\PersonalInformationSumary.dll

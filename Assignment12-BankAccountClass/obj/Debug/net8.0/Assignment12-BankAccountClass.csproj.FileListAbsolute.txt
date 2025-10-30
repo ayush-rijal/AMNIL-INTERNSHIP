@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\bin\Debug\net8.0\Assignment12-BankAccountClass.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\bin\Debug\net8.0\Assignment12-BankAccountClass.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\bin\Debug\net8.0\Assignment12-BankAccountClass.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\bin\Debug\net8.0\Assignment12-BankAccountClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\bin\Debug\net8.0\Assignment12-BankAccountClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\refint\Assignment12-BankAccountClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\Assignment12-BankAccountClass.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment12-BankAccountClass\obj\Debug\net8.0\ref\Assignment12-BankAccountClass.dll

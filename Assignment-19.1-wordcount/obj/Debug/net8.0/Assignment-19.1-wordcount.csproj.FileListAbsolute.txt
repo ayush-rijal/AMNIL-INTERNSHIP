@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\bin\Debug\net8.0\Assignment-19.1-wordcount.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\bin\Debug\net8.0\Assignment-19.1-wordcount.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\bin\Debug\net8.0\Assignment-19.1-wordcount.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\bin\Debug\net8.0\Assignment-19.1-wordcount.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\bin\Debug\net8.0\Assignment-19.1-wordcount.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\refint\Assignment-19.1-wordcount.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\Assignment-19.1-wordcount.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-19.1-wordcount\obj\Debug\net8.0\ref\Assignment-19.1-wordcount.dll

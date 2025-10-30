@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\bin\Debug\net8.0\Assignment4-CompoundInterest.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\bin\Debug\net8.0\Assignment4-CompoundInterest.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\bin\Debug\net8.0\Assignment4-CompoundInterest.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\bin\Debug\net8.0\Assignment4-CompoundInterest.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\bin\Debug\net8.0\Assignment4-CompoundInterest.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\refint\Assignment4-CompoundInterest.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\Assignment4-CompoundInterest.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment4-CompoundInterest\obj\Debug\net8.0\ref\Assignment4-CompoundInterest.dll

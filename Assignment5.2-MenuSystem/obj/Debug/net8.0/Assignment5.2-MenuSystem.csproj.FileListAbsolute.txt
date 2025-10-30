@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\bin\Debug\net8.0\Assignment5.2-MenuSystem.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\bin\Debug\net8.0\Assignment5.2-MenuSystem.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\bin\Debug\net8.0\Assignment5.2-MenuSystem.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\bin\Debug\net8.0\Assignment5.2-MenuSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\bin\Debug\net8.0\Assignment5.2-MenuSystem.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\refint\Assignment5.2-MenuSystem.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\Assignment5.2-MenuSystem.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment5.2-MenuSystem\obj\Debug\net8.0\ref\Assignment5.2-MenuSystem.dll

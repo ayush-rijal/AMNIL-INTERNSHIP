@@ -1,0 +1,857 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\services\\queryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\services\\queryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\data\\schoolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\data\\schoolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentdatabasemanagementsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB769D6B-DD58-4CCF-AC52-7407178B5C83}|StudentDatabaseManagementSystem\\StudentDatabase.csproj|solutionrelative:studentdatabasemanagementsystem\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3054A29-C707-42C0-975B-A4941F1FE756}|LibraryManagementSystem\\LibraryManagementSystem.csproj|e:\\c-sharp dot net internships\\dot net internship task\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3054A29-C707-42C0-975B-A4941F1FE756}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99DAB0B9-BF10-4719-A387-4AA6D52312BF}|AssignmentTasks\\AssignmentTasks.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignmenttasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99DAB0B9-BF10-4719-A387-4AA6D52312BF}|AssignmentTasks\\AssignmentTasks.csproj|solutionrelative:assignmenttasks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9FF66A-D888-46EC-B6D0-81B994EFC9A0}|Assignment-TextFileProcessor\\Assignment-TextFileProcessor.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment-textfileprocessor\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9FF66A-D888-46EC-B6D0-81B994EFC9A0}|Assignment-TextFileProcessor\\Assignment-TextFileProcessor.csproj|solutionrelative:assignment-textfileprocessor\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EB6244-5F74-40B1-9A1D-E98CFBCDE9DD}|StudentGradeManagementSystem\\StudentGradeManagementSystem.csproj|e:\\c-sharp dot net internships\\dot net internship task\\studentgrademanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0EB6244-5F74-40B1-9A1D-E98CFBCDE9DD}|StudentGradeManagementSystem\\StudentGradeManagementSystem.csproj|solutionrelative:studentgrademanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A6EF9B-3C2E-4FEA-98AB-28A917C76A4D}|Assignment18\\Assignment18.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A6EF9B-3C2E-4FEA-98AB-28A917C76A4D}|Assignment18\\Assignment18.csproj|solutionrelative:assignment18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D966ED5C-03CF-45D7-ABAD-713EB6B0B3D2}|Assignment 17\\Assignment 17.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment 17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D966ED5C-03CF-45D7-ABAD-713EB6B0B3D2}|Assignment 17\\Assignment 17.csproj|solutionrelative:assignment 17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE307087-F032-4494-B8F7-3D7A11C3E783}|Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj|e:\\c-sharp dot net internships\\dot net internship task\\asssignment15-abstractclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE307087-F032-4494-B8F7-3D7A11C3E783}|Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj|solutionrelative:asssignment15-abstractclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A89FA33A-C275-4F3D-B835-541E0D19EC5D}|Assign9.2-ModifiedCalculator\\Assign9.2-ModifiedCalculator.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assign9.2-modifiedcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89FA33A-C275-4F3D-B835-541E0D19EC5D}|Assign9.2-ModifiedCalculator\\Assign9.2-ModifiedCalculator.csproj|solutionrelative:assign9.2-modifiedcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{899495D9-B30C-4247-8260-92914F3CA7E4}|assignement-19.2-Task queue\\assignement-19.2-Task queue.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignement-19.2-task queue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{899495D9-B30C-4247-8260-92914F3CA7E4}|assignement-19.2-Task queue\\assignement-19.2-Task queue.csproj|solutionrelative:assignement-19.2-task queue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A0BB8B6-1983-4B57-8659-9E0EA4AAA93E}|Assignment20-Linq\\Assignment20-Linq.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment20-linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A0BB8B6-1983-4B57-8659-9E0EA4AAA93E}|Assignment20-Linq\\Assignment20-Linq.csproj|solutionrelative:assignment20-linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2D5BC1-68D3-4822-A1B3-844F1D0F7032}|Assignment-19.1-wordcount\\Assignment-19.1-wordcount.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment-19.1-wordcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2D5BC1-68D3-4822-A1B3-844F1D0F7032}|Assignment-19.1-wordcount\\Assignment-19.1-wordcount.csproj|solutionrelative:assignment-19.1-wordcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E53E4EAD-0B8E-4A1B-AC72-733D82439905}|Assignment12-BankAccountClass\\Assignment12-BankAccountClass.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment12-bankaccountclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E53E4EAD-0B8E-4A1B-AC72-733D82439905}|Assignment12-BankAccountClass\\Assignment12-BankAccountClass.csproj|solutionrelative:assignment12-bankaccountclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B73BB730-8F1C-4A9F-9A0C-091D9932C8D4}|Assignment13-EmployeeClass\\Assignment13-EmployeeClass.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment13-employeeclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B73BB730-8F1C-4A9F-9A0C-091D9932C8D4}|Assignment13-EmployeeClass\\Assignment13-EmployeeClass.csproj|solutionrelative:assignment13-employeeclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{921D3976-CB5D-41F5-8B85-1F142F662D14}|Assignment14-ShapeHeirarchy\\Assignment14-ShapeHeirarchy.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment14-shapeheirarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{921D3976-CB5D-41F5-8B85-1F142F662D14}|Assignment14-ShapeHeirarchy\\Assignment14-ShapeHeirarchy.csproj|solutionrelative:assignment14-shapeheirarchy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55AAEEC8-535B-4538-8FDF-370674654ACC}|Assignment15-Interface\\Assignment15-Interface.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment15-interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AAEEC8-535B-4538-8FDF-370674654ACC}|Assignment15-Interface\\Assignment15-Interface.csproj|solutionrelative:assignment15-interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C873751F-F37C-4D37-9A2D-5178B40EDBD4}|Assignment16-MediaPlayer\\Assignment16-MediaPlayer.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment16-mediaplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C873751F-F37C-4D37-9A2D-5178B40EDBD4}|Assignment16-MediaPlayer\\Assignment16-MediaPlayer.csproj|solutionrelative:assignment16-mediaplayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D966ED5C-03CF-45D7-ABAD-713EB6B0B3D2}|Assignment 17\\Assignment 17.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment 17\\assignment 17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D966ED5C-03CF-45D7-ABAD-713EB6B0B3D2}|Assignment 17\\Assignment 17.csproj|solutionrelative:assignment 17\\assignment 17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76CD38C1-3BD5-44C1-90A9-B5BDA789DF6E}|Assignment17-fileexception\\Assignment17-fileexception.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment17-fileexception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76CD38C1-3BD5-44C1-90A9-B5BDA789DF6E}|Assignment17-fileexception\\Assignment17-fileexception.csproj|solutionrelative:assignment17-fileexception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A6EF9B-3C2E-4FEA-98AB-28A917C76A4D}|Assignment18\\Assignment18.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment18\\assignment18.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{60A6EF9B-3C2E-4FEA-98AB-28A917C76A4D}|Assignment18\\Assignment18.csproj|solutionrelative:assignment18\\assignment18.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47A04808-4F8C-4DEA-8A3D-2C68C3E0969B}|Assignment6.3-DiamondPattern\\Assignment6.3-DiamondPattern.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment6.3-diamondpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47A04808-4F8C-4DEA-8A3D-2C68C3E0969B}|Assignment6.3-DiamondPattern\\Assignment6.3-DiamondPattern.csproj|solutionrelative:assignment6.3-diamondpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE307087-F032-4494-B8F7-3D7A11C3E783}|Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj|e:\\c-sharp dot net internships\\dot net internship task\\asssignment15-abstractclass\\asssignment15-abstractclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BE307087-F032-4494-B8F7-3D7A11C3E783}|Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj|solutionrelative:asssignment15-abstractclass\\asssignment15-abstractclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CD3DA90-BCD5-4C30-9888-AD35B22A0FE6}|Assignment6.2-PatternPrint\\Assignment6.2-PatternPrint.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment6.2-patternprint\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CD3DA90-BCD5-4C30-9888-AD35B22A0FE6}|Assignment6.2-PatternPrint\\Assignment6.2-PatternPrint.csproj|solutionrelative:assignment6.2-patternprint\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45A76E97-11C7-4A69-894A-D169EB3BF84E}|Assignment1-Calculator\\Assignment1-Calculator.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment1-calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45A76E97-11C7-4A69-894A-D169EB3BF84E}|Assignment1-Calculator\\Assignment1-Calculator.csproj|solutionrelative:assignment1-calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2157EFE1-5B4C-46EC-AA1A-60EBDDC1397E}|Assignment11-Carclass\\Assignment11-Carclass.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment11-carclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2157EFE1-5B4C-46EC-AA1A-60EBDDC1397E}|Assignment11-Carclass\\Assignment11-Carclass.csproj|solutionrelative:assignment11-carclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{797B3746-3145-47D9-8972-342EF5B9308D}|Assignment-2.1-VariableDeclare\\Assignment-2.1-VariableDeclare.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment-2.1-variabledeclare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{797B3746-3145-47D9-8972-342EF5B9308D}|Assignment-2.1-VariableDeclare\\Assignment-2.1-VariableDeclare.csproj|solutionrelative:assignment-2.1-variabledeclare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8005FE-786F-43F1-82D0-CAAB96F0EC7F}|Assignment11.2-BookSummary\\Assignment11.2-BookSummary.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment11.2-booksummary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8005FE-786F-43F1-82D0-CAAB96F0EC7F}|Assignment11.2-BookSummary\\Assignment11.2-BookSummary.csproj|solutionrelative:assignment11.2-booksummary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74705026-D72B-4710-BA1A-2F936CDC28BE}|Ass9.1\\Ass9.1-stringUtilities.csproj|e:\\c-sharp dot net internships\\dot net internship task\\ass9.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74705026-D72B-4710-BA1A-2F936CDC28BE}|Ass9.1\\Ass9.1-stringUtilities.csproj|solutionrelative:ass9.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE60C5CE-845C-4CE4-A2FD-14543E13FE9F}|Assignment7-Arraygrade\\Assignment7-Arraygrade.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment7-arraygrade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE60C5CE-845C-4CE4-A2FD-14543E13FE9F}|Assignment7-Arraygrade\\Assignment7-Arraygrade.csproj|solutionrelative:assignment7-arraygrade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05DA8D75-965D-4C11-B6B3-95B7431F23E3}|Assignment8-MathUtilities\\Assignment8-MathUtilities.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment8-mathutilities\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DA8D75-965D-4C11-B6B3-95B7431F23E3}|Assignment8-MathUtilities\\Assignment8-MathUtilities.csproj|solutionrelative:assignment8-mathutilities\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03ACD40-B237-4153-B628-BBC984AC3A38}|Assignment4-CompoundInterest\\Assignment4-CompoundInterest.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment4-compoundinterest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03ACD40-B237-4153-B628-BBC984AC3A38}|Assignment4-CompoundInterest\\Assignment4-CompoundInterest.csproj|solutionrelative:assignment4-compoundinterest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23762DAA-2A8F-4129-8960-06EB8231B568}|Assignment5.1-GradeCal\\Assignment5.1-GradeCal.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment5.1-gradecal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23762DAA-2A8F-4129-8960-06EB8231B568}|Assignment5.1-GradeCal\\Assignment5.1-GradeCal.csproj|solutionrelative:assignment5.1-gradecal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD810FA-86C0-4FE3-907B-1E503B84C2C1}|Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment6.2-sumevennumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD810FA-86C0-4FE3-907B-1E503B84C2C1}|Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj|solutionrelative:assignment6.2-sumevennumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435F55C6-C758-4DE9-96A7-1838BA8CDF6B}|Assignment5.2-MenuSystem\\Assignment5.2-MenuSystem.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment5.2-menusystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435F55C6-C758-4DE9-96A7-1838BA8CDF6B}|Assignment5.2-MenuSystem\\Assignment5.2-MenuSystem.csproj|solutionrelative:assignment5.2-menusystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C550C11-4B3E-4A52-B2E6-D390AE5892BA}|Assignment5.3-RockPaperScissor\\Assignment5.3-RockPaperScissor.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment5.3-rockpaperscissor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C550C11-4B3E-4A52-B2E6-D390AE5892BA}|Assignment5.3-RockPaperScissor\\Assignment5.3-RockPaperScissor.csproj|solutionrelative:assignment5.3-rockpaperscissor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD810FA-86C0-4FE3-907B-1E503B84C2C1}|Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment6.2-sumevennumber\\assignment6.2-sumevennumber.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AAD810FA-86C0-4FE3-907B-1E503B84C2C1}|Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj|solutionrelative:assignment6.2-sumevennumber\\assignment6.2-sumevennumber.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C96E7D9-20EB-4471-B9A3-E8FADC5A1768}|Assignment5-Multiplication\\Assignment5-Multiplication.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment5-multiplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C96E7D9-20EB-4471-B9A3-E8FADC5A1768}|Assignment5-Multiplication\\Assignment5-Multiplication.csproj|solutionrelative:assignment5-multiplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5818650C-6BA1-4BF2-9257-B508C4110E04}|Assignment3-PersonalInformationSumary\\Assignment3-PersonalInformationSumary.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment3-personalinformationsumary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5818650C-6BA1-4BF2-9257-B508C4110E04}|Assignment3-PersonalInformationSumary\\Assignment3-PersonalInformationSumary.csproj|solutionrelative:assignment3-personalinformationsumary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C2065E-9010-4681-ACFD-7EDF14E95961}|Assignment-2.2-AgeInDays\\Assignment-2.2-AgeInDays.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment-2.2-ageindays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C2065E-9010-4681-ACFD-7EDF14E95961}|Assignment-2.2-AgeInDays\\Assignment-2.2-AgeInDays.csproj|solutionrelative:assignment-2.2-ageindays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment5.1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment-2.2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-MenuSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment6.2-MenuSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment-2.1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Task3\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Assignment3-PersonalInformationSumary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Task3\\Assignment3-PersonalInformationSumary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEEB991-8E6D-4A6F-9822-1ACB222EEE2E}|Assignment 7.2\\Assignment 7.2-TemperatureWeek.csproj|e:\\c-sharp dot net internships\\dot net internship task\\assignment 7.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEEB991-8E6D-4A6F-9822-1ACB222EEE2E}|Assignment 7.2\\Assignment 7.2-TemperatureWeek.csproj|solutionrelative:assignment 7.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 277,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Grade.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Models\\Grade.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Grade.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Models\\Grade.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:29:26.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Models\\Student.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Student.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Models\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:04:52.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QueryService.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Services\\QueryService.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Services\\QueryService.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Services\\QueryService.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Services\\QueryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:04:12.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Program.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:03:16.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchoolContext.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Data\\SchoolContext.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Data\\SchoolContext.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Data\\SchoolContext.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Data\\SchoolContext.cs",
+              "ViewState": "AgIAAAYAAACAmZmZmZkJwBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:02:59.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "StudentDatabaseManagementSystem\\Models\\Course.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentDatabaseManagementSystem\\Models\\Course.cs",
+              "RelativeToolTip": "StudentDatabaseManagementSystem\\Models\\Course.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:02:56.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\AssignmentTasks\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentTasks\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\AssignmentTasks\\Program.cs",
+              "RelativeToolTip": "AssignmentTasks\\Program.cs",
+              "ViewState": "AgIAAMEAAABAMzMzMzMjwNEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:44:03.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-TextFileProcessor\\Class1.cs",
+              "RelativeDocumentMoniker": "Assignment-TextFileProcessor\\Class1.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-TextFileProcessor\\Class1.cs",
+              "RelativeToolTip": "Assignment-TextFileProcessor\\Class1.cs",
+              "ViewState": "AgIAAD0AAACAmZmZmZkjwEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:42:11.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:47:28.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 17\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment 17\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 17\\Program.cs",
+              "RelativeToolTip": "Assignment 17\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:28:33.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\assignement-19.2-Task queue\\Program.cs",
+              "RelativeDocumentMoniker": "assignement-19.2-Task queue\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\assignement-19.2-Task queue\\Program.cs",
+              "RelativeToolTip": "assignement-19.2-Task queue\\Program.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAIBJwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:55:47.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assign9.2-ModifiedCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "Assign9.2-ModifiedCalculator\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assign9.2-ModifiedCalculator\\Program.cs",
+              "RelativeToolTip": "Assign9.2-ModifiedCalculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:19:44.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment18\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment18\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment18\\Program.cs",
+              "RelativeToolTip": "Assignment18\\Program.cs",
+              "ViewState": "AgIAAGoAAADAMzMzMzMrwJMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:43:21.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Asssignment15-AbstractClass\\Program.cs",
+              "RelativeDocumentMoniker": "Asssignment15-AbstractClass\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Asssignment15-AbstractClass\\Program.cs",
+              "RelativeToolTip": "Asssignment15-AbstractClass\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:31:27.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentGradeManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "StudentGradeManagementSystem\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\StudentGradeManagementSystem\\Program.cs",
+              "RelativeToolTip": "StudentGradeManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:59:18.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment16-MediaPlayer\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment16-MediaPlayer\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment16-MediaPlayer\\Program.cs",
+              "RelativeToolTip": "Assignment16-MediaPlayer\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAm5mZmZkRwCIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T09:55:23.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Assignment 17.csproj",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 17\\Assignment 17.csproj",
+              "RelativeDocumentMoniker": "Assignment 17\\Assignment 17.csproj",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 17\\Assignment 17.csproj",
+              "RelativeToolTip": "Assignment 17\\Assignment 17.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T09:55:19.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment20-Linq\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment20-Linq\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment20-Linq\\Program.cs",
+              "RelativeToolTip": "Assignment20-Linq\\Program.cs",
+              "ViewState": "AgIAADIAAADgZmZmZmYewE8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T10:56:30.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-19.1-wordcount\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment-19.1-wordcount\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-19.1-wordcount\\Program.cs",
+              "RelativeToolTip": "Assignment-19.1-wordcount\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:35:50.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment15-Interface\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment15-Interface\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment15-Interface\\Program.cs",
+              "RelativeToolTip": "Assignment15-Interface\\Program.cs",
+              "ViewState": "AgIAAFsAAAAANjMzMzMbwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T06:35:32.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment14-ShapeHeirarchy\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment14-ShapeHeirarchy\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment14-ShapeHeirarchy\\Program.cs",
+              "RelativeToolTip": "Assignment14-ShapeHeirarchy\\Program.cs",
+              "ViewState": "AgIAAFAAAACgAAAAAAAuwHEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:54:40.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment13-EmployeeClass\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment13-EmployeeClass\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment13-EmployeeClass\\Program.cs",
+              "RelativeToolTip": "Assignment13-EmployeeClass\\Program.cs",
+              "ViewState": "AgIAAEYAAADAzczMzMwQwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:42:40.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment12-BankAccountClass\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment12-BankAccountClass\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment12-BankAccountClass\\Program.cs",
+              "RelativeToolTip": "Assignment12-BankAccountClass\\Program.cs",
+              "ViewState": "AgIAAFYAAAAAMzMzMzMfwEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T02:58:59.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment17-fileexception\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment17-fileexception\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment17-fileexception\\Program.cs",
+              "RelativeToolTip": "Assignment17-fileexception\\Program.cs",
+              "ViewState": "AgIAACYAAADAMzMzMzMrwBgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:13:31.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Assignment18.csproj",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment18\\Assignment18.csproj",
+              "RelativeDocumentMoniker": "Assignment18\\Assignment18.csproj",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment18\\Assignment18.csproj",
+              "RelativeToolTip": "Assignment18\\Assignment18.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T11:46:32.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Asssignment15-AbstractClass.csproj",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj",
+              "RelativeDocumentMoniker": "Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj",
+              "RelativeToolTip": "Asssignment15-AbstractClass\\Asssignment15-AbstractClass.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-10T06:37:03.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment1-Calculator\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1-Calculator\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment1-Calculator\\Program.cs",
+              "RelativeToolTip": "Assignment1-Calculator\\Program.cs",
+              "ViewState": "AgIAAFIAAABgmpmZmZkjwFcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:49:06.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.3-DiamondPattern\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment6.3-DiamondPattern\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.3-DiamondPattern\\Program.cs",
+              "RelativeToolTip": "Assignment6.3-DiamondPattern\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T08:58:54.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment7-Arraygrade\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment7-Arraygrade\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment7-Arraygrade\\Program.cs",
+              "RelativeToolTip": "Assignment7-Arraygrade\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAzczMzMwzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:28:50.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-PatternPrint\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment6.2-PatternPrint\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-PatternPrint\\Program.cs",
+              "RelativeToolTip": "Assignment6.2-PatternPrint\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:49:58.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment11.2-BookSummary\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment11.2-BookSummary\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment11.2-BookSummary\\Program.cs",
+              "RelativeToolTip": "Assignment11.2-BookSummary\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:56:56.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment11-Carclass\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment11-Carclass\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment11-Carclass\\Program.cs",
+              "RelativeToolTip": "Assignment11-Carclass\\Program.cs",
+              "ViewState": "AgIAADkAAAAAnJmZmZkJwE0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:43:10.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment8-MathUtilities\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment8-MathUtilities\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment8-MathUtilities\\Program.cs",
+              "RelativeToolTip": "Assignment8-MathUtilities\\Program.cs",
+              "ViewState": "AgIAAHIAAAAA0MzMzMwQwBUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T03:25:56.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.1-VariableDeclare\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment-2.1-VariableDeclare\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.1-VariableDeclare\\Program.cs",
+              "RelativeToolTip": "Assignment-2.1-VariableDeclare\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:58:11.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Ass9.1\\Program.cs",
+              "RelativeDocumentMoniker": "Ass9.1\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Ass9.1\\Program.cs",
+              "RelativeToolTip": "Ass9.1\\Program.cs",
+              "ViewState": "AgIAAC8AAACAMzMzMzMhwEIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:32:25.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment4-CompoundInterest\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment4-CompoundInterest\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment4-CompoundInterest\\Program.cs",
+              "RelativeToolTip": "Assignment4-CompoundInterest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T13:10:46.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-SumEvenNumber\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment6.2-SumEvenNumber\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-SumEvenNumber\\Program.cs",
+              "RelativeToolTip": "Assignment6.2-SumEvenNumber\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:55:26.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.2-MenuSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5.2-MenuSystem\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.2-MenuSystem\\Program.cs",
+              "RelativeToolTip": "Assignment5.2-MenuSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T08:40:15.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.1-GradeCal\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5.1-GradeCal\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.1-GradeCal\\Program.cs",
+              "RelativeToolTip": "Assignment5.1-GradeCal\\Program.cs",
+              "ViewState": "AgIAACIAAACAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:03:43.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.2-AgeInDays\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment-2.2-AgeInDays\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.2-AgeInDays\\Program.cs",
+              "RelativeToolTip": "Assignment-2.2-AgeInDays\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:58:13.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 7.2\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment 7.2\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment 7.2\\Program.cs",
+              "RelativeToolTip": "Assignment 7.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:12:29.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.3-RockPaperScissor\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5.3-RockPaperScissor\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.3-RockPaperScissor\\Program.cs",
+              "RelativeToolTip": "Assignment5.3-RockPaperScissor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T03:43:38.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Assignment6.2-SumEvenNumber.csproj",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj",
+              "RelativeDocumentMoniker": "Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj",
+              "RelativeToolTip": "Assignment6.2-SumEvenNumber\\Assignment6.2-SumEvenNumber.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T09:52:23.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.2\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment-2.2\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.2\\Program.cs",
+              "RelativeToolTip": "Assignment-2.2\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:29:11.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.1\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment-2.1\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment-2.1\\Program.cs",
+              "RelativeToolTip": "Assignment-2.1\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:26:44.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Program.cs",
+              "RelativeDocumentMoniker": "Task3\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Program.cs",
+              "RelativeToolTip": "Task3\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:52:58.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5-Multiplication\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5-Multiplication\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5-Multiplication\\Program.cs",
+              "RelativeToolTip": "Assignment5-Multiplication\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:31:25.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment3-PersonalInformationSumary\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment3-PersonalInformationSumary\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment3-PersonalInformationSumary\\Program.cs",
+              "RelativeToolTip": "Assignment3-PersonalInformationSumary\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:58:14.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.1\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment5.1\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment5.1\\Program.cs",
+              "RelativeToolTip": "Assignment5.1\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:50:22.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-MenuSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment6.2-MenuSystem\\Program.cs",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Assignment6.2-MenuSystem\\Program.cs",
+              "RelativeToolTip": "Assignment6.2-MenuSystem\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:45:01.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Assignment3-PersonalInformationSumary.csproj",
+              "DocumentMoniker": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Assignment3-PersonalInformationSumary.csproj",
+              "RelativeDocumentMoniker": "Task3\\Assignment3-PersonalInformationSumary.csproj",
+              "ToolTip": "E:\\C-sharp Dot Net Internships\\DOT NET INTERNSHIP TASK\\Task3\\Assignment3-PersonalInformationSumary.csproj",
+              "RelativeToolTip": "Task3\\Assignment3-PersonalInformationSumary.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-12T10:59:53.545Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 166,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\bin\Debug\net8.0\Assignment6.3-DiamondPattern.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\bin\Debug\net8.0\Assignment6.3-DiamondPattern.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\bin\Debug\net8.0\Assignment6.3-DiamondPattern.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\bin\Debug\net8.0\Assignment6.3-DiamondPattern.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\bin\Debug\net8.0\Assignment6.3-DiamondPattern.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\refint\Assignment6.3-DiamondPattern.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\Assignment6.3-DiamondPattern.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment6.3-DiamondPattern\obj\Debug\net8.0\ref\Assignment6.3-DiamondPattern.dll

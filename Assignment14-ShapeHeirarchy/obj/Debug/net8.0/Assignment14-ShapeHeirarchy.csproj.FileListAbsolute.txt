@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\bin\Debug\net8.0\Assignment14-ShapeHeirarchy.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\bin\Debug\net8.0\Assignment14-ShapeHeirarchy.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\bin\Debug\net8.0\Assignment14-ShapeHeirarchy.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\bin\Debug\net8.0\Assignment14-ShapeHeirarchy.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\bin\Debug\net8.0\Assignment14-ShapeHeirarchy.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\refint\Assignment14-ShapeHeirarchy.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\Assignment14-ShapeHeirarchy.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment14-ShapeHeirarchy\obj\Debug\net8.0\ref\Assignment14-ShapeHeirarchy.dll

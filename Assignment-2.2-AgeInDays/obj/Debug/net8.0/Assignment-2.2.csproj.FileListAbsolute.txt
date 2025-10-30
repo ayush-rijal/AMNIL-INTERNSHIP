@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\bin\Debug\net8.0\Assignment-2.2.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\bin\Debug\net8.0\Assignment-2.2.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\bin\Debug\net8.0\Assignment-2.2.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\bin\Debug\net8.0\Assignment-2.2.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\bin\Debug\net8.0\Assignment-2.2.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\refint\Assignment-2.2.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\Assignment-2.2.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assignment-2.2\obj\Debug\net8.0\ref\Assignment-2.2.dll

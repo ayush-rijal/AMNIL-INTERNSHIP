@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Asssignment15-AbstractClass/1.0.0": {
+        "runtime": {
+          "Asssignment15-AbstractClass.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Asssignment15-AbstractClass/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

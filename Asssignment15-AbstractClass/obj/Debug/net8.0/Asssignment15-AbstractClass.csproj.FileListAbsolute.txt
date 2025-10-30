@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\bin\Debug\net8.0\Asssignment15-AbstractClass.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\bin\Debug\net8.0\Asssignment15-AbstractClass.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\bin\Debug\net8.0\Asssignment15-AbstractClass.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\bin\Debug\net8.0\Asssignment15-AbstractClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\bin\Debug\net8.0\Asssignment15-AbstractClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\refint\Asssignment15-AbstractClass.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\Asssignment15-AbstractClass.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Asssignment15-AbstractClass\obj\Debug\net8.0\ref\Asssignment15-AbstractClass.dll
