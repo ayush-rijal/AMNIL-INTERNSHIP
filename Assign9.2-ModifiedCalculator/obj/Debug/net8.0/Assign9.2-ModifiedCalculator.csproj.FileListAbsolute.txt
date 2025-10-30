@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\bin\Debug\net8.0\Assign9.2-ModifiedCalculator.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\bin\Debug\net8.0\Assign9.2-ModifiedCalculator.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\bin\Debug\net8.0\Assign9.2-ModifiedCalculator.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\bin\Debug\net8.0\Assign9.2-ModifiedCalculator.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\bin\Debug\net8.0\Assign9.2-ModifiedCalculator.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\refint\Assign9.2-ModifiedCalculator.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\Assign9.2-ModifiedCalculator.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Assign9.2-ModifiedCalculator\obj\Debug\net8.0\ref\Assign9.2-ModifiedCalculator.dll

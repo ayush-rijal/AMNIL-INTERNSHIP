@@ -1,0 +1,14 @@
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.AssemblyInfoInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.AssemblyInfo.cs
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.csproj.CoreCompileInputs.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\bin\Debug\net8.0\Ass9.1-stringUtilities.exe
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\bin\Debug\net8.0\Ass9.1-stringUtilities.deps.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\bin\Debug\net8.0\Ass9.1-stringUtilities.runtimeconfig.json
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\bin\Debug\net8.0\Ass9.1-stringUtilities.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\bin\Debug\net8.0\Ass9.1-stringUtilities.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\refint\Ass9.1-stringUtilities.dll
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.pdb
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\Ass9.1-stringUtilities.genruntimeconfig.cache
+E:\C-sharp Dot Net Internships\DOT NET INTERNSHIP TASK\Ass9.1\obj\Debug\net8.0\ref\Ass9.1-stringUtilities.dll
